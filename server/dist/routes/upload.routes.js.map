@@ -1,0 +1,1 @@
+{"version":3,"file":"upload.routes.js","sourceRoot":"","sources":["../../src/routes/upload.routes.ts"],"names":[],"mappings":";;AAAA,qCAAiC;AACjC,wEAAgF;AAChF,6CAAgE;AAEhE,MAAM,MAAM,GAAG,IAAA,gBAAM,GAAE,CAAC;AAExB,MAAM,CAAC,IAAI,CAAC,SAAS,EAAE,mBAAY,EAAE,mBAAY,EAAE,gCAAY,CAAC,CAAC;AACjE,MAAM,CAAC,IAAI,CAAC,WAAW,EAAE,mBAAY,EAAE,mBAAY,EAAE,kCAAc,CAAC,CAAC;AAErE,kBAAe,MAAM,CAAC"}
